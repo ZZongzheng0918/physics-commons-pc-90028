@@ -1,0 +1,20 @@
+{
+  "edges": 64,
+  "threshold": "0.5",
+  "neighbor_range": [
+    "0.37820",
+    "0.38200"
+  ],
+  "non_neighbor_distance_gt": "0.75169",
+  "toroidal_winding": 2,
+  "meridional_winding": 1,
+  "edge_energy_numerators": [
+    -704301385392337,
+    -704301385392273
+  ],
+  "other_energy_numerators": [
+    -322578428913923,
+    -322578428911971
+  ],
+  "denominator": 1000000000000
+}

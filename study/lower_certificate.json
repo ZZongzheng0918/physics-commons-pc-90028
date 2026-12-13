@@ -1,0 +1,19 @@
+{
+  "precision_bits": 128,
+  "alpha": "3.705",
+  "coeff_numerators": [
+    117274738,
+    25607422,
+    -8759523,
+    -13917535,
+    4881617,
+    -7557980,
+    10441456
+  ],
+  "coeff_denominator": 1000000000,
+  "bernstein_leaves": 18,
+  "radial_leaves": 821,
+  "max_depth_index": 20,
+  "lower_self_term": "[-1560.95128898682321838892011 +/- 5.72e-25]",
+  "proven_lower_bound": "-1561"
+}

@@ -1,0 +1,24 @@
+{
+  "precision_bits": 256,
+  "angle_dimension": 191,
+  "fixed": "phi[0]=0",
+  "radius": "1e-25",
+  "center_gradient_norm_lt": "1e-43",
+  "hessian_eigenvalue_gt": "1e-12",
+  "preconditioned_margin_gt": "0.1",
+  "center_energy": "[-1026.880710066906226073276590236885322859115313 +/- 6.96e-44]",
+  "box_energy": "[-1026.8807100669062260733 +/- 4.86e-20]",
+  "minimum_distance_lower": "[0.378207726098679435434976 +/- 3.37e-26]",
+  "Qz": "[0.1018746742291576191757230 +/- 6.17e-26]",
+  "floating_min_eigenvalue": 3.0656916796688114e-07,
+  "upper_endpoint_counts": [
+    58,
+    64,
+    0
+  ],
+  "abs_partial_derivative_lower_endpoints": [
+    "[0.10351571223533 +/- 1.05e-15]",
+    "[85.147158164309 +/- 1.79e-13]",
+    "[48.272206287672 +/- 1.14e-13]"
+  ]
+}

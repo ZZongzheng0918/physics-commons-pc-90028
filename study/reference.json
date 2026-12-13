@@ -1,0 +1,61 @@
+{
+  "suite": "torus-anisotropic-dipoles-v1",
+  "equatorial_arc_bounds": [
+    {
+      "id": "easy_n24_ar25_tilt0",
+      "dphi_min": 0.04286042341844108,
+      "dphi_max": 0.2617993877991494,
+      "dphi_star": 0.10010761229110607,
+      "pair_spacing": 0.35023035670130875,
+      "E_eq_analytical": -632.4411899632237,
+      "E_eq_checker": -632.4411899632238,
+      "abs_diff": 1.1368683772161603e-13,
+      "rel_diff": 1.7975874994515596e-16,
+      "min_dist": 0.3502303567013075,
+      "max_constraint_err": 4.440892098500626e-16,
+      "valid": true
+    },
+    {
+      "id": "med_n32_ar20_tilt0",
+      "dphi_min": 0.04000266714678098,
+      "dphi_max": 0.19634954084936207,
+      "dphi_star": 0.11667923874381114,
+      "pair_spacing": 0.34983919047141465,
+      "E_eq_analytical": -858.2117192076095,
+      "E_eq_checker": -858.2117192076097,
+      "abs_diff": 2.2737367544323206e-13,
+      "rel_diff": 2.6493890767789456e-16,
+      "min_dist": 0.3498391904714136,
+      "max_constraint_err": 4.440892098500626e-16,
+      "valid": true
+    },
+    {
+      "id": "med_n48_ar18_tilt025",
+      "dphi_min": 0.035716184067363155,
+      "dphi_max": 0.1308996938995747,
+      "dphi_star": 0.13089969102464732,
+      "pair_spacing": 0.3662575156562397,
+      "E_eq_analytical": -1110.0368607364999,
+      "E_eq_checker": -1110.036860736499,
+      "abs_diff": 9.094947017729282e-13,
+      "rel_diff": 8.193373877417793e-16,
+      "min_dist": 0.3662575156562378,
+      "max_constraint_err": 6.661338147750939e-16,
+      "valid": true
+    },
+    {
+      "id": "hard_n64_ar15_tilt04",
+      "dphi_min": 0.0320013654906437,
+      "dphi_max": 0.09817477042468103,
+      "dphi_star": 0.09817476853234641,
+      "pair_spacing": 0.24533836691195202,
+      "E_eq_analytical": 7034.02159798915,
+      "E_eq_checker": 7034.021597989158,
+      "abs_diff": 8.185452315956354e-12,
+      "rel_diff": 1.1636945098798616e-15,
+      "min_dist": 0.24533836691195168,
+      "max_constraint_err": 4.440892098500626e-16,
+      "valid": true
+    }
+  ]
+}

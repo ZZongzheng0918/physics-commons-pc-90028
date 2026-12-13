@@ -1,0 +1,38 @@
+{
+  "instance_id": "hard_n64_ar15_tilt04",
+  "method": "mpmath_iv_continuum_ewald_fourier_positivity",
+  "periodic_ewald_remainder_bound": 0.0,
+  "strict_continuum": {
+    "domain": {
+      "r_min": 0.08,
+      "r_max": "inf",
+      "m_norm_max": 1.0
+    },
+    "alpha_cert": 4.404098802568316,
+    "interval_subdivisions": 3469,
+    "min_pair_lower_enclosure": 8.476395847636659e-07,
+    "U_lower_cert": -2056.29272488006,
+    "U_lower_cert_interval": [
+      -2056.29272488006,
+      -2056.29272488006
+    ]
+  },
+  "feasible_set_F_delta": {
+    "domain": {
+      "r_min": 0.0799999,
+      "r_max": "inf",
+      "m_norm_max": 1.0000001
+    },
+    "alpha_cert": 4.404099095934927,
+    "interval_subdivisions": 3469,
+    "min_pair_lower_enclosure": 9.067511924884775e-07,
+    "U_lower_cert": -2056.2935470611433,
+    "U_lower_cert_interval": [
+      -2056.2935470611433,
+      -2056.2935470611433
+    ]
+  },
+  "U_upper": -1026.8798143052597,
+  "certified_relative_gap_strict": 1.0024667894277914,
+  "certified_relative_gap_F_delta": 1.0024675900872957
+}

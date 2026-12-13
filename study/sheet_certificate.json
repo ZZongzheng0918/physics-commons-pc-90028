@@ -1,0 +1,34 @@
+{
+  "base": {
+    "precision_bits": 128,
+    "alpha": "3.705",
+    "coeff_numerators": [
+      117274738,
+      25607422,
+      -8759523,
+      -13917535,
+      4881617,
+      -7557980,
+      10441456
+    ],
+    "coeff_denominator": 1000000000,
+    "bernstein_leaves": 18,
+    "radial_leaves": 821,
+    "max_depth_index": 20,
+    "lower_self_term": "[-1560.95128898682321838892011 +/- 5.72e-25]",
+    "proven_lower_bound": "-1561"
+  },
+  "samples_per_source_angle": 224,
+  "samples_target": 448,
+  "surface_norm_squared": "[1712.9562230695 +/- 1.58e-11]",
+  "radial_penalty": "[0.008290605183277526 +/- 3.00e-19]",
+  "interpolant_curvature_limits": [
+    "[6.63568806228890 +/- 4.68e-15]",
+    "[7.76752681803767 +/- 2.89e-15]"
+  ],
+  "minimum_projection_lower": "[10.754373416041880 +/- 1.60e-16]",
+  "rounded_projection_lower": "10.75",
+  "rounded_norm_squared_upper": 1713,
+  "lower_estimate": "[-1422.7890006038693363 +/- 1.07e-17]",
+  "proven_lower_bound": -1423
+}

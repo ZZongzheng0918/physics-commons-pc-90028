@@ -1,0 +1,9 @@
+{
+  "energy_lower_numerator": -1026880710066816630753538623854061,
+  "energy_upper_numerator": -1026880710066816630753538623847051,
+  "denominator": 1000000000000000000000000000000,
+  "qz_above": "0.10187",
+  "distance_above": "0.37820",
+  "constraint_errors_below": "9.9999995e-8",
+  "pair_count": 2016
+}
