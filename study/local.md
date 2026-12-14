@@ -36,7 +36,23 @@ $$
 $$
 The bracket includes the derivative of $0.05 |v|^{-6}$. Set $D=G_p\cdot(p-bn)/(m^2-b^2)$. Holding the angles fixed, the three partial derivatives are $G_x\cdot n$, $mD$, and $G_p\cdot n-bD$.
 
-For all angles in the full-case box at the prescribed vertex, **signs_for** encloses these derivatives strictly opposite in sign to the endpoint signs. The smallest absolute values exceed $0.103$, $85.14$, and $48.27$ respectively. By continuity the signs persist in a neighborhood of the stationary point including sufficiently small inward changes. In that neighborhood, any inward change of one or more coordinates from the vertex strictly raises the energy at fixed angles, by integration on the segment from the vertex. The angular minimum and this strict inequality prove a strict local minimum modulo axial rotations on the full feasible set. The angular box radius is explicit. This argument supplies existence of a neighborhood in the other coordinates, without a numerical radius for it.
+For all angles in the full-case box at the prescribed vertex, **signs_for** encloses these derivatives strictly opposite in sign to the endpoint signs. The smallest absolute values exceed $0.103$, $85.14$, and $48.27$ respectively.
+
+The supplementary [interval calculation](full_box.py) verifies a stronger statement. Let $y_0$ denote the full-case center and take $\|y-y_0\|_\infty\le 10^{-7}$ in the 191 free angles. Simultaneously let all 192 other variables range independently over their **entire** allowed intervals, of half-width $10^{-7}$ around $(1,1,0.4)$. All separations exceed $0.378$ and $Q_z>0.1018$ on this product. For every site the three signed inward derivatives satisfy
+
+$$
+-\sigma_a E_a>0.09,\qquad -\sigma_m E_m>85,\qquad -\sigma_b E_b>48.
+$$
+
+The code first differentiates the pair energy $C/r^3-3AB/r^5+1/(20r^6)$ directly, where $C=p\cdot q$ and $r=|x-z|$. The three directions $(x',p')$ are $(n,0)$, $(0,m\tau/w)$ and $(0,n-b\tau/w)$. A second evaluation uses the Cartesian formula above with interval-valued inputs. Both enclosures must pass. Reproduce the [output](full_box.log) with `python -I -B study/full_box.py` from the repository root.
+
+Write $z$ for the tolerance coordinates and $z_*$ for the vertex. Integrating along the segment from $z_*$ to $z$ at fixed angles gives
+
+$$
+E(y,z)-E(y,z_*)\ge 0.09\|a-a_*\|_1+85\|m-m_*\|_1+48\|b-b_*\|_1 .
+$$
+
+Thus the vertex minimizes the energy uniquely in every tolerance fiber of this box. For the joint strict local minimum we use the smaller angular ball of radius $10^{-25}$ from the curvature argument. The larger angular box controls the one-sided derivatives only. No angular convexity at radius $10^{-7}$ or global optimality follows.
 
 ## What is transported to the checker
 

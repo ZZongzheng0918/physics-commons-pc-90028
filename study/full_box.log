@@ -1,0 +1,5 @@
+direct derivative lower endpoints [0.0989026996920 +/- 3.66e-14] [85.1458443193 +/- 9.05e-12] [48.2714652167 +/- 1.06e-11]
+Cartesian gradient lower endpoints [0.100313792066 +/- 4.99e-13] [85.1458650318 +/- 4.92e-11] [48.2713832925 +/- 9.29e-12]
+PASS 192 simultaneous intervals, 191 free angles, half-width 1e-7
+PASS all separations > 0.378, Qz > 0.1018
+PASS signed inward derivatives > 0.09, 85, 48 (a, m, b)

@@ -13,3 +13,7 @@ Zongzheng Zhang (Tsinghua University), with OpenAI Codex (GPT-6). This retrospec
 9. Prepared a standalone publication tree. Removed machine-specific package search paths, checked seven reference files against the proposer’s pinned commit and ran the updated replay with the primary input under submission/. Both original grade reports reproduced exactly as JSON objects, and the post hoc comparison also reproduced. All 14 subprocesses completed successfully. Historical research scripts in the export may differ from the published, cleaned versions.
 
 The [redacted trajectory](trace/events.jsonl) contains 138 events from the research phase. The [export notes](trace/README.md) identify omissions and redactions. For the publication replay see [verification.jsonl](trace/verification.jsonl).
+
+## 14 December 2026 · Quantitative one-sided estimate
+
+Following the catalog review, ran the original vertex check and a new full-product test in a fresh directory with Python 3.12.14 and python-flint 0.9.0. Both the direct pair derivatives and Cartesian gradient calculation enclose all inward derivatives strictly above zero. See [the proof](study/local.md) and [output](study/full_box.log). The published catalog summary did not identify the individual unverified claim. This supplement addresses its explicit neighborhood caveat.

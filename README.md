@@ -20,6 +20,8 @@ The primary input intentionally uses the allowed $10^{-7}$ deviations. The indep
 
 ## Mathematical claims for independent review
 
+**14 December supplement.** A [second interval calculation](study/full_box.py) now certifies all 192 one-sided derivative signs over the full product of tolerance intervals. [Quantitative bounds](study/local.md) · [Run log](study/full_box.log). The submitted coordinates and energy bounds are unchanged.
+
 The [local argument](study/local.md) gives strict local minima modulo axial rotation, including one on the tolerance domain. A [separate continuum argument](study/bound.md) proposes $E^*>-1423$ on that domain. Together with the upper witness it implies that every minimizer has at least one particle with $|z|>0.060$. These claims require review beyond the original grader. The ground-state energy, universal orientational order and ground-state winding remain open.
 
 ## Reproduce the result
